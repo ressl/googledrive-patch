@@ -1,3 +1,6 @@
+<!-- ressl-badges -->
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/ressl)
+
 To get Google Drive File Stream running in Big Sur beta, run the following commands in a Terminal:
 
 ```
